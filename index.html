@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loaren higienerako gomendioak</title>
+    <!-- Tailwind CSS desde CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-slate-100 min-h-screen font-sans antialiased pb-12">
+
+    <!-- Header con título y selector doble ESP / EUS -->
+    <header class="sticky top-0 z-50 bg-slate-800/80 backdrop-blur-md border-b border-slate-700/50 shadow-md">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <h1 id="main-title" class="text-xl sm:text-2xl font-bold text-sky-400 text-center sm:text-left">
+                Loaren higienerako gomendioak
+            </h1>
+            
+            <!-- Selector de idioma tipo píldora -->
+            <div class="inline-flex bg-slate-900/90 p-1 rounded-full border border-slate-700/80 shadow-inner">
+                <button id="btn-es" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all duration-300">
+                    ESP
+                </button>
+                <button id="btn-eu" class="px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-bold transition-all duration-300">
+                    EUS
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenedor principal para las tarjetas -->
+    <main class="max-w-6xl mx-auto px-4 mt-8">
+        <div id="recommendations-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Las tarjetas se generan dinámicamente con JS -->
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
